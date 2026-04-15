@@ -1,0 +1,24 @@
+Task 1: name="Yugandhar"
+        age=31
+        height=5.3
+        print(name, age, height)
+
+Task 2: print(f"Name: {name} | Age: {age} | Height: {height} | Student: {is_student}"
+
+Task 3: Arithmetic Operations 
+
+age_month= age*31 
+
+age_days=age*365 
+
+age_remender=age%7 
+
+age_squared=age**2 
+
+print("Age in months:", age_month) 
+
+print("Age in days:", age_days) 
+
+print("Age in weeks:", age_remender) 
+
+print("Age squared:", age_squared)
